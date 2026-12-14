@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms &amp; Conditions – QuickChat &amp; Share</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+        line-height: 1.8;
+        color: #2c3e50;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        padding: 0;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #ffffff;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        border-radius: 20px;
+        overflow: hidden;
+        margin-top: 40px;
+        margin-bottom: 40px;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #25D366 0%, #20ba5a 100%);
+        padding: 60px 40px;
+        text-align: center;
+        color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .header::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+        animation: pulse 15s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+      }
+
+      .header h1 {
+        font-size: 52px;
+        font-weight: 700;
+        margin-bottom: 15px;
+        position: relative;
+        z-index: 1;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+
+      .header p {
+        font-size: 20px;
+        opacity: 0.95;
+        position: relative;
+        z-index: 1;
+      }
+
+      .content {
+        padding: 50px 40px;
+      }
+
+      h2 {
+        font-size: 32px;
+        color: #25D366;
+        margin-top: 50px;
+        margin-bottom: 20px;
+        font-weight: 700;
+        position: relative;
+        padding-bottom: 15px;
+      }
+
+      h2::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background: linear-gradient(90deg, #25D366 0%, #20ba5a 100%);
+        border-radius: 2px;
+      }
+
+      h2:first-of-type {
+        margin-top: 0;
+      }
+
+      h3 {
+        font-size: 26px;
+        color: #34495e;
+        margin-top: 30px;
+        margin-bottom: 15px;
+        font-weight: 600;
+      }
+
+      p {
+        font-size: 18px;
+        margin-bottom: 20px;
+        line-height: 1.9;
+        color: #555;
+      }
+
+      ul {
+        margin: 20px 0;
+        padding-left: 0;
+        list-style: none;
+      }
+
+      li {
+        font-size: 18px;
+        margin-bottom: 15px;
+        padding-left: 35px;
+        position: relative;
+        line-height: 1.8;
+        color: #555;
+      }
+
+      li::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: #25D366;
+        font-weight: bold;
+        font-size: 20px;
+      }
+
+      a {
+        color: #25D366;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border-bottom: 2px solid transparent;
+      }
+
+      a:hover {
+        border-bottom-color: #25D366;
+        opacity: 0.8;
+      }
+
+      .important-box {
+        background: linear-gradient(135deg, #fff9e6 0%, #fff3cc 100%);
+        border-left: 5px solid #ffc107;
+        padding: 25px 30px;
+        margin: 30px 0;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(255, 193, 7, 0.1);
+      }
+
+      .important-box p {
+        margin: 0;
+        color: #856404;
+        font-weight: 500;
+      }
+
+      .warning-box {
+        background: linear-gradient(135deg, #ffe6e6 0%, #ffcccc 100%);
+        border-left: 5px solid #dc3545;
+        padding: 25px 30px;
+        margin: 30px 0;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(220, 53, 69, 0.1);
+      }
+
+      .warning-box p {
+        margin: 0;
+        color: #721c24;
+        font-weight: 500;
+      }
+
+      .contact-box {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        border-radius: 15px;
+        padding: 35px;
+        margin: 40px 0;
+        text-align: center;
+        border: 2px solid #dee2e6;
+      }
+
+      .contact-box p {
+        margin: 10px 0;
+        font-size: 19px;
+      }
+
+      .contact-box strong {
+        color: #25D366;
+        font-size: 22px;
+      }
+
+      .footer {
+        background: #f8f9fa;
+        padding: 30px 40px;
+        text-align: center;
+        border-top: 3px solid #25D366;
+      }
+
+      .effective-date {
+        font-style: italic;
+        color: #6c757d;
+        font-size: 17px;
+        font-weight: 500;
+      }
+
+      .section-divider {
+        height: 2px;
+        background: linear-gradient(90deg, transparent 0%, #25D366 50%, transparent 100%);
+        margin: 50px 0;
+      }
+
+      .numbered-section {
+        counter-reset: section;
+      }
+
+      .numbered-section h2::before {
+        counter-increment: section;
+        content: counter(section) ". ";
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          margin: 20px;
+          border-radius: 15px;
+        }
+
+        .header {
+          padding: 40px 25px;
+        }
+
+        .header h1 {
+          font-size: 36px;
+        }
+
+        .header p {
+          font-size: 17px;
+        }
+
+        .content {
+          padding: 35px 25px;
+        }
+
+        h2 {
+          font-size: 26px;
+        }
+
+        h3 {
+          font-size: 22px;
+        }
+
+        p, li {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Terms &amp; Conditions</h1>
+        <p>QuickChat &amp; Share for Mac</p>
+      </div>
+
+      <div class="content">
+        <p>These Terms &amp; Conditions ("Terms", "Agreement") govern your access to and use of the QuickChat &amp; Share macOS application, including QuickChat &amp; Share for Safari and the QuickChat &amp; Share Share Menu extension ("the App", "Service"), developed and operated by The Red Arrow Apps ("we", "our", "us", or "Company"). Our mobile app has separate <a href="terms.html">terms and conditions</a>.</p>
+
+        <div class="important-box">
+          <p><strong>Important:</strong> By downloading, installing, accessing, or using QuickChat &amp; Share, you agree to be bound by these Terms. If you do not agree with any part of these Terms, you must not use the App.</p>
+        </div>
+
+        <div class="numbered-section">
+          <h2>Acceptance of Terms</h2>
+          <p>By accessing or using QuickChat &amp; Share, you acknowledge that you have read, understood, and agree to be bound by these Terms and our <a href="privacy-mac.html">Mac Privacy Policy</a>. These Terms apply to all users of the App.</p>
+
+          <h2>Description of Service</h2>
+          <p>QuickChat &amp; Share is a macOS menu bar utility and extension suite that provides the following features:</p>
+          <ul>
+            <li>Opens one-to-one chat windows in supported messaging applications (WhatsApp, Telegram, Messages, Signal, and Viber) without saving phone numbers to your contacts</li>
+            <li>Detects international country codes and validates phone numbers before launching a chat</li>
+            <li>Supports optional prepared messages and locally stored reusable message templates</li>
+            <li>Provides a Safari extension (QuickChat &amp; Share for Safari) to act on phone numbers you select and right-click in Safari</li>
+            <li>Provides a macOS Share Menu extension (QuickChat &amp; Share) to hand off text, web links, a single photo, or a single video to WhatsApp</li>
+          </ul>
+          <p>QuickChat &amp; Share prepares chats and handoffs for you to review and send yourself; it never sends messages automatically on your behalf.</p>
+
+          <h2>Eligibility</h2>
+          <p>You must be at least 13 years of age to use this App. By using the App, you represent and warrant that you meet this age requirement. If you are under 18, you must have permission from a parent or legal guardian to use the App.</p>
+
+          <h2>License Grant</h2>
+          <p>Subject to your compliance with these Terms and the Apple Media Services Terms and Conditions, we grant you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the App on Mac computers running macOS 14.0 or later that you own or control for your personal or internal business use.</p>
+
+          <h3>License Restrictions</h3>
+          <p>You agree not to:</p>
+          <ul>
+            <li>Modify, adapt, translate, or create derivative works of the App</li>
+            <li>Reverse engineer, decompile, disassemble, or attempt to derive the source code of the App</li>
+            <li>Remove, alter, or obscure any copyright, trademark, or other proprietary rights notices</li>
+            <li>Rent, lease, lend, sell, redistribute, or sublicense the App</li>
+            <li>Use the App for any illegal or unauthorized purpose</li>
+            <li>Circumvent or attempt to circumvent any security or sandboxing features of the App</li>
+          </ul>
+
+          <div class="section-divider"></div>
+
+          <h2>Clipboard, Safari, and Share Extensions</h2>
+
+          <h3>Clipboard Access</h3>
+          <p>QuickChat &amp; Share never reads your clipboard automatically when opened. It reads the clipboard only when you explicitly choose Paste, and copies a message to the clipboard only when your selected messaging app cannot prefill prepared text.</p>
+
+          <h3>Safari Extension</h3>
+          <p>QuickChat &amp; Share for Safari has no standing permission to read websites. It receives only the text you select at the moment you click one of its right-click menu actions and passes it locally to QuickChat &amp; Share on your Mac.</p>
+
+          <h3>Share Menu Extension</h3>
+          <p>When you share text, web links, one photo, or one video through QuickChat &amp; Share, the item is handed directly to WhatsApp on your Mac (or opens wa.me in your browser for text and links when WhatsApp is not installed). Photos and videos are copied temporarily so WhatsApp can open them, and copies older than one day are removed the next time you use the share extension.</p>
+
+          <h2>User Responsibilities</h2>
+          <p>You are solely responsible for:</p>
+          <ul>
+            <li>The accuracy of phone numbers you enter or select</li>
+            <li>The content of any messages, links, photos, or videos you share or send</li>
+            <li>Obtaining any required consent before contacting any individual</li>
+            <li>Complying with applicable laws, regulations, and messaging platform terms</li>
+            <li>Maintaining the security of your Mac</li>
+          </ul>
+
+          <h3>Prohibited Uses</h3>
+          <p>You agree not to use the App to:</p>
+          <ul>
+            <li>Send spam, bulk unsolicited messages, or engage in harassment</li>
+            <li>Violate any applicable laws or regulations</li>
+            <li>Infringe upon the rights of others</li>
+            <li>Send fraudulent, deceptive, or misleading content</li>
+            <li>Engage in any activity that could harm minors</li>
+            <li>Distribute malware, viruses, or harmful files</li>
+            <li>Impersonate any person or entity</li>
+          </ul>
+
+          <div class="section-divider"></div>
+
+          <h2>Purchases and Third-Party Services</h2>
+
+          <h3>Mac App Store Purchase</h3>
+          <p>QuickChat &amp; Share is offered as a one-time paid purchase on the Mac App Store. It contains no advertisements, no in-app purchases, and no subscriptions:</p>
+          <ul>
+            <li>All payments and billing are processed directly by Apple through the Mac App Store</li>
+            <li>Refund requests are handled by Apple in accordance with the Apple App Store refund policy</li>
+            <li>Pricing is displayed in the Mac App Store and may vary by region</li>
+          </ul>
+
+          <h3>External Messaging Applications</h3>
+          <p>QuickChat &amp; Share opens chats and shares content in third-party messaging applications (such as WhatsApp, Telegram, Messages, Signal, and Viber) or their official web links. Once handed off, your use of those applications or websites is governed by their own terms of service and privacy policies. QuickChat &amp; Share is an independent utility developed by The Red Arrow Apps and is not affiliated with, endorsed by, or sponsored by WhatsApp LLC, Meta Platforms, Telegram, Signal, Rakuten Viber, or Apple Inc.</p>
+
+          <h2>Intellectual Property Rights</h2>
+          <p>The App and all its content, features, and functionality, including software code, user interface design, graphics, icons, and text, are owned by The Red Arrow Apps or its licensors and are protected by applicable copyright, trademark, and intellectual property laws.</p>
+
+          <h2>Privacy and Local Storage</h2>
+          <p>Your use of the App is also governed by our <a href="privacy-mac.html">Mac Privacy Policy</a>. QuickChat &amp; Share collects no personal data, includes no analytics or ad SDKs, and stores your default country, preferred app, and message templates solely on your Mac.</p>
+
+          <div class="section-divider"></div>
+
+          <h2>Disclaimer of Warranties</h2>
+          <div class="warning-box">
+            <p>THE APP IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE RED ARROW APPS DISCLAIMS ALL WARRANTIES.</p>
+          </div>
+          <p>We do not warrant that:</p>
+          <ul>
+            <li>The App will meet your specific requirements</li>
+            <li>The App will operate uninterrupted or error-free across all future macOS or third-party app updates</li>
+            <li>Any errors or defects will be corrected</li>
+            <li>External messaging applications will continue to support existing URL schemes or file handoff behaviour</li>
+          </ul>
+
+          <h2>Limitation of Liability</h2>
+          <div class="warning-box">
+            <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE RED ARROW APPS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA, OR USE.</p>
+          </div>
+
+          <h2>Indemnification</h2>
+          <p>You agree to defend, indemnify, and hold harmless The Red Arrow Apps from and against any claims, liabilities, damages, losses, costs, expenses, or fees arising from your use or misuse of the App, your violation of these Terms, your violation of any third-party rights or applicable laws, or content you pass to external messaging applications.</p>
+
+          <h2>Updates and Termination</h2>
+          <p>We may update, modify, or discontinue features of the App at any time. These Terms remain in effect until terminated by you (by uninstalling and ceasing use of the App) or by us if you breach these Terms.</p>
+
+          <h2>Changes to Terms</h2>
+          <p>We may update these Terms from time to time by publishing the updated version on this page and revising the "Last Updated" date below. Your continued use of the App after any changes constitutes acceptance of the updated Terms.</p>
+
+          <h2>Governing Law and Dispute Resolution</h2>
+          <p>These Terms shall be governed by and construed in accordance with the laws of the Province of Ontario, Canada, without regard to its conflict of law provisions. Any dispute arising out of or relating to these Terms or the App shall first be addressed through informal negotiation at <a href="mailto:theredarrowapps@gmail.com">theredarrowapps@gmail.com</a>, and if unresolved, shall be subject to the exclusive jurisdiction of the courts located in Ontario, Canada.</p>
+
+          <h2>Apple App Store Additional Terms</h2>
+          <p>Because you obtained the App through the Mac App Store, the following additional terms apply:</p>
+          <ul>
+            <li>These Terms are between you and The Red Arrow Apps, not Apple</li>
+            <li>Apple has no obligation to furnish maintenance or support services for the App</li>
+            <li>Apple is not responsible for addressing any claims relating to the App</li>
+            <li>Apple is a third-party beneficiary of these Terms and may enforce them against you</li>
+          </ul>
+
+          <h2>Severability and Entire Agreement</h2>
+          <p>If any provision of these Terms is found unenforceable or invalid, it shall be limited to the minimum extent necessary so the remaining Terms remain in full force and effect. These Terms and our <a href="privacy-mac.html">Mac Privacy Policy</a> constitute the entire agreement between you and The Red Arrow Apps regarding QuickChat &amp; Share.</p>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <div class="contact-box">
+          <h2 style="margin-top: 0; padding-bottom: 0;">Contact Information</h2>
+          <p>If you have any questions, concerns, or feedback regarding these Terms or the App, please contact us at:</p>
+          <p><strong>The Red Arrow Apps</strong></p>
+          <p>Email: <a href="mailto:theredarrowapps@gmail.com">theredarrowapps@gmail.com</a></p>
+          <p>Location: Ontario, Canada</p>
+        </div>
+
+        <div class="important-box">
+          <p><strong>Acknowledgment:</strong> BY DOWNLOADING, INSTALLING, ACCESSING, OR USING QUICKCHAT &amp; SHARE, YOU ACKNOWLEDGE THAT YOU HAVE READ THESE TERMS, UNDERSTAND THEM, AND AGREE TO BE BOUND BY THEM.</p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <p class="effective-date">Last Updated: December 14, 2026</p>
+      </div>
+    </div>
+  </body>
+</html>
