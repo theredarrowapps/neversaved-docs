@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support – QuickChat &amp; Share</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+        line-height: 1.8;
+        color: #2c3e50;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        padding: 0;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #ffffff;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        border-radius: 20px;
+        overflow: hidden;
+        margin-top: 40px;
+        margin-bottom: 40px;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #25D366 0%, #20ba5a 100%);
+        padding: 60px 40px;
+        text-align: center;
+        color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .header::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+        animation: pulse 15s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+      }
+
+      .header h1 {
+        font-size: 52px;
+        font-weight: 700;
+        margin-bottom: 15px;
+        position: relative;
+        z-index: 1;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+
+      .header p {
+        font-size: 20px;
+        opacity: 0.95;
+        position: relative;
+        z-index: 1;
+      }
+
+      .content {
+        padding: 50px 40px;
+      }
+
+      h2 {
+        font-size: 32px;
+        color: #25D366;
+        margin-top: 50px;
+        margin-bottom: 20px;
+        font-weight: 700;
+        position: relative;
+        padding-bottom: 15px;
+      }
+
+      h2::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background: linear-gradient(90deg, #25D366 0%, #20ba5a 100%);
+        border-radius: 2px;
+      }
+
+      h2:first-of-type {
+        margin-top: 0;
+      }
+
+      h3 {
+        font-size: 26px;
+        color: #34495e;
+        margin-top: 30px;
+        margin-bottom: 15px;
+        font-weight: 600;
+      }
+
+      p {
+        font-size: 18px;
+        margin-bottom: 20px;
+        line-height: 1.9;
+        color: #555;
+      }
+
+      ul {
+        margin: 20px 0;
+        padding-left: 0;
+        list-style: none;
+      }
+
+      li {
+        font-size: 18px;
+        margin-bottom: 15px;
+        padding-left: 35px;
+        position: relative;
+        line-height: 1.8;
+        color: #555;
+      }
+
+      li::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: #25D366;
+        font-weight: bold;
+        font-size: 20px;
+      }
+
+      a {
+        color: #25D366;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border-bottom: 2px solid transparent;
+      }
+
+      a:hover {
+        border-bottom-color: #25D366;
+        opacity: 0.8;
+      }
+
+      .important-box {
+        background: linear-gradient(135deg, #fff9e6 0%, #fff3cc 100%);
+        border-left: 5px solid #ffc107;
+        padding: 25px 30px;
+        margin: 30px 0;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(255, 193, 7, 0.1);
+      }
+
+      .important-box p {
+        margin: 0;
+        color: #856404;
+        font-weight: 500;
+      }
+
+      .highlight-section {
+        background: linear-gradient(135deg, #e8f8f0 0%, #d4f1e5 100%);
+        border-radius: 15px;
+        padding: 30px;
+        margin: 30px 0;
+        border: 2px solid #25D366;
+      }
+
+      .highlight-section h2 {
+        margin-top: 0;
+      }
+
+      .contact-box {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        border-radius: 15px;
+        padding: 35px;
+        margin: 40px 0;
+        text-align: center;
+        border: 2px solid #dee2e6;
+      }
+
+      .contact-box p {
+        margin: 10px 0;
+        font-size: 19px;
+      }
+
+      .contact-box strong {
+        color: #25D366;
+        font-size: 22px;
+      }
+
+      .footer {
+        background: #f8f9fa;
+        padding: 30px 40px;
+        text-align: center;
+        border-top: 3px solid #25D366;
+      }
+
+      .effective-date {
+        font-style: italic;
+        color: #6c757d;
+        font-size: 17px;
+        font-weight: 500;
+      }
+
+      .section-divider {
+        height: 2px;
+        background: linear-gradient(90deg, transparent 0%, #25D366 50%, transparent 100%);
+        margin: 50px 0;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          margin: 20px;
+          border-radius: 15px;
+        }
+
+        .header {
+          padding: 40px 25px;
+        }
+
+        .header h1 {
+          font-size: 36px;
+        }
+
+        .header p {
+          font-size: 17px;
+        }
+
+        .content {
+          padding: 35px 25px;
+        }
+
+        h2 {
+          font-size: 26px;
+        }
+
+        h3 {
+          font-size: 22px;
+        }
+
+        p, li {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Support</h1>
+        <p>QuickChat &amp; Share for Mac</p>
+      </div>
+
+      <div class="content">
+        <div class="contact-box">
+          <h2 style="margin-top: 0; padding-bottom: 0;">Contact Us</h2>
+          <p>For help, problems or suggestions, email us at <a href="mailto:theredarrowapps@gmail.com">theredarrowapps@gmail.com</a>. Please include your macOS version and what you were trying to do.</p>
+          <p><strong>The Red Arrow Apps</strong></p>
+        </div>
+
+        <h2>Finding the App</h2>
+        <p>QuickChat &amp; Share lives in the menu bar at the top of your screen. It has no Dock icon. Open the app, then click the speech bubble icon in the menu bar.</p>
+
+        <h2>Turning On the Safari Extension</h2>
+        <ul>
+          <li>Click the menu bar icon, click the gear, then choose Set Up Safari.</li>
+          <li>Click Open Safari Settings and turn on QuickChat &amp; Share for Safari.</li>
+          <li>Select a phone number on a web page, then right-click it.</li>
+        </ul>
+
+        <h2>Turning On the Share Menu</h2>
+        <ul>
+          <li>Click the menu bar icon, click the gear, then choose Set Up Share Menu.</li>
+          <li>Click Open Extension Settings, open Sharing, then turn on QuickChat &amp; Share.</li>
+        </ul>
+
+        <h2>Common Questions</h2>
+        <h3>Why can't I share a photo or video?</h3>
+        <p>WhatsApp for Mac must be installed, and you can share one photo or video at a time. Other files, such as PDFs, are not supported.</p>
+        <h3>Which messaging apps can I use?</h3>
+        <p>WhatsApp and Messages. Without WhatsApp for Mac, WhatsApp chats open in your web browser.</p>
+        <h3>How do I get a refund?</h3>
+        <p>Apple handles Mac App Store payments and refunds. You can ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+        <p><a href="privacy-mac.html">Privacy Policy</a> · <a href="terms-mac.html">Terms &amp; Conditions</a></p>
+      </div>
+
+      <div class="footer">
+        <p class="effective-date">Last Updated: December 14, 2026</p>
+      </div>
+    </div>
+  </body>
+</html>
